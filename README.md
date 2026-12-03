@@ -80,3 +80,7 @@ SELECT post_id FROM posts ORDER BY embedding <=> $1 LIMIT 10;
 ```
 
 Wire each into `async keywordSearch(query)` and `async semanticSearch(query)` returning ranked `post_id` lists, then run your exact same metric code. The metrics do not change, only where the ranked lists come from.
+
+
+## Submission
+Implementation is in `eval.js`. The result table and interpretation are in [RESULT.md](RESULT.md).
